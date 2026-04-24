@@ -1,0 +1,166 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources 4 0 R /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >>
+endobj
+5 0 obj
+<< /Length 8500 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(HOSTING PLATFORM - SYSTEM DOCUMENTATION) Tj
+ET
+
+BT
+/F1 12 Tf
+50 720 Td
+(3.3 SYSTEM ANALYSIS) Tj
+ET
+
+BT
+/F1 10 Tf
+50 700 Td
+(Platform Overview) Tj
+ET
+
+BT
+/F1 9 Tf
+50 685 Td
+(Your Hosting Platform is a school project providing simplified static website hosting.) Tj
+0 -15 Td
+(It eliminates DNS complexity by using path-based routing instead of subdomains.) Tj
+0 -15 Td
+(Core Features:) Tj
+0 -12 Td
+(- Easy file uploads without technical setup) Tj
+0 -12 Td
+(- Live preview via unique URLs) Tj
+0 -12 Td
+(- Path-based proxy routing) Tj
+0 -12 Td
+(- User isolation with unique site IDs) Tj
+0 -12 Td
+(- Firebase authentication) Tj
+ET
+
+BT
+/F1 10 Tf
+50 540 Td
+(Key Constraints:) Tj
+ET
+
+BT
+/F1 9 Tf
+50 525 Td
+(- Vercel deployment has filesystem write limitations) Tj
+0 -12 Td
+(- Static hosting only (no backend processing)) Tj
+0 -12 Td
+(- Path-based URLs instead of custom domains) Tj
+ET
+
+BT
+/F1 12 Tf
+50 480 Td
+(3.4 SYSTEM ARCHITECTURE) Tj
+ET
+
+BT
+/F1 9 Tf
+50 465 Td
+(Client Layer: React Login/Register + File Upload UI) Tj
+0 -15 Td
+(API Layer: Next.js API Routes) Tj
+0 -15 Td
+(Storage Layer: Firebase Auth, Storage, Cloud) Tj
+0 -15 Td
+(Serving Layer: Proxy Route /api/proxy/{siteId}) Tj
+0 -15 Td
+(Output: Public URL for live website access) Tj
+ET
+
+BT
+/F1 12 Tf
+50 360 Td
+(3.5 SYSTEM DESIGN - INPUT/PROCESS/OUTPUT) Tj
+ET
+
+BT
+/F1 10 Tf
+50 345 Td
+(INPUT:) Tj
+ET
+
+BT
+/F1 9 Tf
+50 330 Td
+(1. User registration with email/password) Tj
+0 -12 Td
+(2. File upload - folder containing HTML, CSS, JS) Tj
+0 -12 Td
+(3. Files packaged in FormData with auth token) Tj
+ET
+
+BT
+/F1 10 Tf
+50 290 Td
+(PROCESS:) Tj
+ET
+
+BT
+/F1 9 Tf
+50 275 Td
+(1. Verify Firebase authentication token) Tj
+0 -12 Td
+(2. Validate file types and sizes) Tj
+0 -12 Td
+(3. Generate unique site ID) Tj
+0 -12 Td
+(4. Store files in Firebase Storage) Tj
+0 -12 Td
+(5. Save metadata to database) Tj
+0 -12 Td
+(6. Set up proxy routing rules) Tj
+ET
+
+BT
+/F1 10 Tf
+50 185 Td
+(OUTPUT:) Tj
+ET
+
+BT
+/F1 9 Tf
+50 170 Td
+(1. HTTP 201 response with siteId) Tj
+0 -12 Td
+(2. Public preview URL generated) Tj
+0 -12 Td
+(3. User redirected to dashboard) Tj
+0 -12 Td
+(4. Site accessible via proxy route) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000214 00000 n 
+0000000301 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+8851
+%%EOF
